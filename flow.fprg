@@ -1,0 +1,38 @@
+<?xml version="1.0"?>
+<flowgorithm fileversion="4.2">
+    <attributes>
+        <attribute name="name" value="flow"/>
+        <attribute name="authors" value="User"/>
+        <attribute name="about" value=""/>
+        <attribute name="saved" value="2026-08-06 12:38:13 PM"/>
+        <attribute name="created" value="VXNlcjtHSUhBTi1ORVRIS0VMVU07MjAyNi0wOC0wNjsxMjoyODoxNCBQTTsyNzkw"/>
+        <attribute name="edited" value="VXNlcjtHSUhBTi1ORVRIS0VMVU07MjAyNi0wOC0wNjsxMjozODoxMyBQTTsxOzI4OTg="/>
+    </attributes>
+    <function name="Main" type="None" variable="">
+        <parameters/>
+        <body>
+            <output expression="MainMenu" newline="True"/>
+            <input variable="Option"/>
+            <if expression="Option = 1">
+                <then>
+                    <input variable="AddGuest"/>
+                </then>
+                <else>
+                    <if expression="Option = 2">
+                        <then>
+                            <output expression="AllGuests" newline="True"/>
+                        </then>
+                        <else>
+                            <if expression="Option = 3">
+                                <then>
+                                    <call expression="DeleteGuest"/>
+                                </then>
+                                <else/>
+                            </if>
+                        </else>
+                    </if>
+                </else>
+            </if>
+        </body>
+    </function>
+</flowgorithm>
